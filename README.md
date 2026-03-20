@@ -1,4 +1,6 @@
-# magic-privacy
+# private-counter
+
+**Repo:** https://github.com/pratikbuilds/private-counter
 
 A minimal **counter** on Solana, running on **Magic Block Ephemeral Rollup (ER)** with **permissioned** access (Anchor + `ephemeral-rollups-sdk`).
 
